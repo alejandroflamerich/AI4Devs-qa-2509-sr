@@ -15,7 +15,7 @@ const RecruiterDashboard = () => {
                     <Card className="shadow p-4">
                         <h5 className="mb-4">Añadir Candidato</h5>
                         <Link to="/add-candidate">
-                            <Button variant="primary" className="btn-block">Añadir Nuevo Candidato</Button>
+                            <Button variant="primary" className="btn-block" data-testid="add-candidate-button">Añadir Nuevo Candidato</Button>
                         </Link>
                     </Card>
                 </Col>
@@ -23,7 +23,7 @@ const RecruiterDashboard = () => {
                     <Card className="shadow p-4">
                         <h5 className="mb-4">Ver Posiciones</h5>
                         <Link to="/positions">
-                            <Button variant="primary" className="btn-block">Ir a Posiciones</Button>
+                            <Button variant="primary" className="btn-block" data-testid="go-to-positions">Ir a Posiciones</Button>
                         </Link>
                     </Card>
                 </Col>

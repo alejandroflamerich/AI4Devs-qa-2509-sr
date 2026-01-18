@@ -108,12 +108,13 @@ const AddCandidateForm = () => {
                             <Form.Group controlId="firstName">
                                 <Form.Label>Nombre</Form.Label>
                                 <Form.Control
-                                    type="text"
-                                    name="firstName"
-                                    required
-                                    onChange={(e) => setCandidate({ ...candidate, firstName: e.target.value })}
-                                    className="form-control shadow-sm"
-                                />
+                                        type="text"
+                                        name="firstName"
+                                        required
+                                        onChange={(e) => setCandidate({ ...candidate, firstName: e.target.value })}
+                                        className="form-control shadow-sm"
+                                        data-testid="input-firstName"
+                                    />
                             </Form.Group>
                             <Form.Group controlId="lastName">
                                 <Form.Label>Apellido</Form.Label>
@@ -123,6 +124,7 @@ const AddCandidateForm = () => {
                                     required
                                     onChange={(e) => setCandidate({ ...candidate, lastName: e.target.value })}
                                     className="form-control shadow-sm"
+                                    data-testid="input-lastName"
                                 />
                             </Form.Group>
                             <Form.Group controlId="email">
@@ -133,6 +135,7 @@ const AddCandidateForm = () => {
                                     required
                                     onChange={(e) => setCandidate({ ...candidate, email: e.target.value })}
                                     className="form-control shadow-sm"
+                                    data-testid="input-email"
                                 />
                             </Form.Group>
                             <Form.Group controlId="phone">
@@ -269,7 +272,7 @@ const AddCandidateForm = () => {
                             ))}
                         </Col>
                     </Row>
-                    <Button type="submit" className="btn btn-primary btn-block shadow-sm mt-5">Enviar</Button>
+                    <Button type="submit" className="btn btn-primary btn-block shadow-sm mt-5" data-testid="submit-add-candidate">Enviar</Button>
                     {error && <Alert variant="danger" className="mt-3">{error}</Alert>}
                     {successMessage && <Alert variant="success" className="mt-3">{successMessage}</Alert>}
                 </Form>

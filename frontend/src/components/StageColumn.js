@@ -8,8 +8,8 @@ const StageColumn = ({ stage, index, onCardClick }) => (
         <Droppable droppableId={`${index}`}>
             {(provided) => (
                 <Card className="mb-4" ref={provided.innerRef} {...provided.droppableProps}>
-                    <Card.Header className="text-center">{stage.title}</Card.Header>
-                    <Card.Body>
+                    <Card.Header className="text-center" data-testid={`stage-header-${stage.id}`}>{stage.title}</Card.Header>
+                    <Card.Body data-testid={`stage-body-${stage.id}`}>
                         {stage.candidates.map((candidate, idx) => (
                             <CandidateCard key={candidate.id} candidate={candidate} index={idx} onClick={onCardClick} />
                         ))}
