@@ -87,9 +87,9 @@ const Positions: React.FC = () => {
                                 <span className={`badge ${position.status === 'Open' ? 'bg-warning' : position.status === 'Contratado' ? 'bg-success' : position.status === 'Borrador' ? 'bg-secondary' : 'bg-warning'} text-white`}>
                                     {position.status}
                                 </span>
-                                <div className="d-flex justify-content-between mt-3">
-                                    <Button variant="primary" onClick={() => navigate(`/positions/${position.id}`)}>Ver proceso</Button>
-                                    <Button variant="secondary">Editar</Button>
+                                <div className="d-flex justify-content-between mt-3" data-testid={`position-card-${position.id}`}>
+                                    <Button variant="primary" onClick={() => navigate(`/positions/${position.id}`)} data-testid={`view-process-${position.id}`}>Ver proceso</Button>
+                                    <Button variant="secondary" data-testid={`edit-position-${position.id}`}>Editar</Button>
                                 </div>
                             </Card.Body>
                         </Card>
